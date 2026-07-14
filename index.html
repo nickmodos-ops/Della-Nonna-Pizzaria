@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- ================= SEO BÁSICO ================= -->
+  <title>Pizzaria Della Nonna | Cantina Italiana em Cornélio Procópio - PR</title>
+  <meta name="description" content="Pizzaria Della Nonna — cantina caseira em Cornélio Procópio, PR. Pizzas tradicionais, especiais e doces, feitas com massa artesanal e forno a lenha. Nota 4,5 no Google com mais de 600 avaliações.">
+  <meta name="keywords" content="pizzaria, Cornélio Procópio, pizza artesanal, Della Nonna, cantina italiana">
+  <meta name="robots" content="noindex, nofollow"> <!-- Protótipo: não deve ser indexado -->
+  <meta name="author" content="Della Nonna - Protótipo de demonstração">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Pizzaria Della Nonna | Cornélio Procópio - PR">
+  <meta property="og:description" content="Tradição italiana, sabor que reúne famílias. Conheça a Della Nonna.">
+  <meta property="og:type" content="website">
+
+  <!-- Favicon simples via emoji (placeholder) -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🍕</text></svg>">
+
+  <!-- Fontes: Fraunces (display, serifada e expressiva) + Manrope (corpo, geométrica e limpa) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ======================================================
+       AVISO DE PROTÓTIPO (barra fixa fina no topo)
+  ======================================================= -->
+  <div class="proto-bar">
+    Protótipo de demonstração comercial — não é o site oficial da Pizzaria Della Nonna
+  </div>
+
+  <!-- ======================================================
+       NAVEGAÇÃO
+  ======================================================= -->
+  <header class="site-header" id="siteHeader">
+    <nav class="nav container">
+      <a href="#top" class="brand">
+        <span class="brand-mark" aria-hidden="true">🍕</span>
+        <span class="brand-text">Della<em>Nonna</em></span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#sobre" class="nav-link">História</a></li>
+        <li><a href="#especialidades" class="nav-link">Cardápio</a></li>
+        <li><a href="#diferenciais" class="nav-link">Diferenciais</a></li>
+        <li><a href="#avaliacoes" class="nav-link">Avaliações</a></li>
+        <li><a href="#localizacao" class="nav-link">Localização</a></li>
+      </ul>
+
+      <a href="#pedido" class="btn btn-small btn-outline nav-cta">Fazer Pedido</a>
+    </nav>
+  </header>
+
+  <main id="top">
+
+    <!-- ======================================================
+         HERO — seção de abertura em tela cheia
+    ======================================================= -->
+    <section class="hero" id="hero">
+      <div class="hero-illustration" aria-hidden="true">
+        <!-- Ilustração de linha vetorial (pizza + azeitonas + manjericão), estilo assinatura usado em todo o site -->
+        <svg viewBox="0 0 600 600" class="line-pizza line-pizza--hero">
+          <circle cx="300" cy="300" r="230" class="lp-crust"/>
+          <circle cx="300" cy="300" r="180" class="lp-sauce"/>
+          <circle cx="220" cy="230" r="18" class="lp-topping"/>
+          <circle cx="360" cy="210" r="18" class="lp-topping"/>
+          <circle cx="330" cy="330" r="18" class="lp-topping"/>
+          <circle cx="240" cy="360" r="18" class="lp-topping"/>
+          <circle cx="380" cy="340" r="18" class="lp-topping"/>
+          <path d="M180 260 Q200 230 230 250 Q210 275 180 260Z" class="lp-leaf"/>
+          <path d="M400 380 Q420 350 445 370 Q425 395 400 380Z" class="lp-leaf"/>
+        </svg>
+      </div>
+
+      <div class="hero-content container">
+        <p class="eyebrow eyebrow--light" data-reveal>Cantina Italiana · Cornélio Procópio – PR</p>
+        <h1 class="hero-title" data-reveal>Pizzaria <em>Della Nonna</em></h1>
+        <p class="hero-subtitle" data-reveal>Tradição italiana, sabor que reúne famílias.</p>
+
+        <div class="hero-actions" data-reveal>
+          <a href="#especialidades" class="btn btn-primary">Ver Cardápio</a>
+          <a href="#pedido" class="btn btn-ghost">Fazer Pedido</a>
+        </div>
+      </div>
+
+      <!-- Selo giratório: nota do Google, elemento de assinatura do site -->
+      <a href="#avaliacoes" class="rating-stamp" aria-label="Nota 4,5 no Google, mais de 600 avaliações">
+        <svg viewBox="0 0 200 200" class="rating-stamp-ring" aria-hidden="true">
+          <defs>
+            <path id="stampCircle" d="M 100,100 m -80,0 a 80,80 0 1,1 160,0 a 80,80 0 1,1 -160,0"/>
+          </defs>
+          <text>
+            <textPath href="#stampCircle" startOffset="0%">
+              PIZZARIA DELLA NONNA • DESDE SEMPRE CASEIRA • CORNÉLIO PROCÓPIO •
+            </textPath>
+          </text>
+        </svg>
+        <span class="rating-stamp-center">
+          <strong>4,5</strong>
+          <i class="fa-solid fa-star" aria-hidden="true"></i>
+        </span>
+      </a>
+
+      <a href="#sobre" class="scroll-cue" aria-label="Rolar para próxima seção">
+        <span></span>
+      </a>
+    </section>
+
+    <!-- ======================================================
+         SOBRE — história fictícia da pizzaria
+    ======================================================= -->
+    <section class="about" id="sobre">
+      <div class="container about-grid">
+
+        <div class="about-visual" data-reveal>
+          <div class="frame-illustration">
+            <svg viewBox="0 0 400 500" class="line-pizza line-pizza--kitchen" aria-hidden="true">
+              <rect x="40" y="40" width="320" height="420" rx="6" class="lp-frame"/>
+              <circle cx="200" cy="200" r="90" class="lp-crust"/>
+              <circle cx="200" cy="200" r="65" class="lp-sauce"/>
+              <path d="M120 340 h160" class="lp-line"/>
+              <path d="M140 370 h120" class="lp-line"/>
+              <path d="M160 400 h80" class="lp-line"/>
+              <circle cx="170" cy="180" r="10" class="lp-topping"/>
+              <circle cx="230" cy="170" r="10" class="lp-topping"/>
+              <circle cx="210" cy="230" r="10" class="lp-topping"/>
+            </svg>
+            <span class="frame-caption">área reservada para foto real da cozinha</span>
+          </div>
+        </div>
+
+        <div class="about-text" data-reveal>
+          <p class="eyebrow">Nossa História</p>
+          <h2 class="section-title">Uma cozinha que carrega histórias</h2>
+          <p class="lead">
+            Contam por aqui que tudo começou com uma nonna que não media ingredientes —
+            media carinho. A história que compartilhamos abaixo é uma inspiração fictícia,
+            criada para este protótipo, mas o espírito é o mesmo que guia qualquer boa
+            pizzaria de bairro: mesa farta, conversa boa e forno sempre aceso.
+          </p>
+          <p>
+            Diz a lenda da casa que a receita da massa passou de mão em mão, de avó para
+            filha, de filha para neto, ganhando pequenos ajustes a cada geração — um tempo
+            de descanso a mais aqui, uma pitada de azeite a mais ali. O resultado é uma
+            cantina descontraída, onde amigos se acomodam por horas, o vinho desce fácil e
+            a pizza é sempre desculpa boa para ficar mais um pouco.
+          </p>
+          <p class="disclaimer-inline">
+            <i class="fa-regular fa-circle-question" aria-hidden="true"></i>
+            História ilustrativa, criada apenas para fins de demonstração — não representa
+            fatos reais da empresa.
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ======================================================
+         ESPECIALIDADES — cardápio em cards
+    ======================================================= -->
+    <section class="specialties" id="especialidades">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <p class="eyebrow">Cardápio</p>
+          <h2 class="section-title">Especialidades da casa</h2>
+          <p class="lead">Da massa clássica às combinações mais ousadas da cantina.</p>
+        </div>
+
+        <div class="cards-grid">
+
+          <article class="spec-card" data-reveal>
+            <div class="spec-card-media spec-card-media--trad">
+              <svg viewBox="0 0 200 200" class="line-pizza" aria-hidden="true">
+                <circle cx="100" cy="100" r="78" class="lp-crust"/>
+                <circle cx="100" cy="100" r="58" class="lp-sauce"/>
+                <circle cx="75" cy="80" r="8" class="lp-topping"/>
+                <circle cx="120" cy="70" r="8" class="lp-topping"/>
+                <circle cx="110" cy="115" r="8" class="lp-topping"/>
+                <circle cx="80" cy="120" r="8" class="lp-topping"/>
+              </svg>
+            </div>
+            <div class="spec-card-body">
+              <h3>Pizzas Tradicionais</h3>
+              <p>Os clássicos que nunca saem de moda: mussarela, calabresa, marguerita e companhia, do jeito que sempre foram.</p>
+            </div>
+          </article>
+
+          <article class="spec-card" data-reveal>
+            <div class="spec-card-media spec-card-media--especial">
+              <svg viewBox="0 0 200 200" class="line-pizza" aria-hidden="true">
+                <circle cx="100" cy="100" r="78" class="lp-crust"/>
+                <circle cx="100" cy="100" r="58" class="lp-sauce"/>
+                <path d="M70 85 Q90 65 110 85 Q95 105 70 85Z" class="lp-leaf"/>
+                <circle cx="125" cy="110" r="8" class="lp-topping"/>
+                <circle cx="95" cy="125" r="8" class="lp-topping"/>
+              </svg>
+            </div>
+            <div class="spec-card-body">
+              <h3>Pizzas Especiais</h3>
+              <p>Combinações autorais da cantina, com ingredientes selecionados e toques de criatividade da casa.</p>
+            </div>
+          </article>
+
+          <article class="spec-card" data-reveal>
+            <div class="spec-card-media spec-card-media--doce">
+              <svg viewBox="0 0 200 200" class="line-pizza" aria-hidden="true">
+                <circle cx="100" cy="100" r="78" class="lp-crust"/>
+                <circle cx="100" cy="100" r="58" class="lp-sauce lp-sauce--doce"/>
+                <circle cx="80" cy="90" r="6" class="lp-topping lp-topping--doce"/>
+                <circle cx="115" cy="80" r="6" class="lp-topping lp-topping--doce"/>
+                <circle cx="105" cy="120" r="6" class="lp-topping lp-topping--doce"/>
+                <circle cx="130" cy="110" r="6" class="lp-topping lp-topping--doce"/>
+              </svg>
+            </div>
+            <div class="spec-card-body">
+              <h3>Pizzas Doces</h3>
+              <p>Chocolate, frutas e outras combinações para fechar a noite com chave doce.</p>
+            </div>
+          </article>
+
+          <article class="spec-card" data-reveal>
+            <div class="spec-card-media spec-card-media--bebida">
+              <svg viewBox="0 0 200 200" class="line-pizza" aria-hidden="true">
+                <path d="M80 50 h40 l-8 60 a24 24 0 0 1 -24 0 Z" class="lp-glass"/>
+                <path d="M100 110 v40" class="lp-line"/>
+                <path d="M80 150 h40" class="lp-line"/>
+              </svg>
+            </div>
+            <div class="spec-card-body">
+              <h3>Bebidas</h3>
+              <p>Vinhos, sucos, refrigerantes e chope gelado para acompanhar qualquer pedido.</p>
+            </div>
+          </article>
+
+        </div>
+
+        <p class="menu-note" data-reveal>
+          <i class="fa-regular fa-note-sticky" aria-hidden="true"></i>
+          Cardápio ilustrativo. Preços e sabores completos disponíveis diretamente com a casa.
+        </p>
+      </div>
+    </section>
+
+    <!-- ======================================================
+         DIFERENCIAIS — ícones em destaque
+    ======================================================= -->
+    <section class="features" id="diferenciais">
+      <div class="container">
+        <div class="section-head section-head--light" data-reveal>
+          <p class="eyebrow eyebrow--light">Por que a Della Nonna</p>
+          <h2 class="section-title section-title--light">Diferenciais da casa</h2>
+        </div>
+
+        <div class="features-grid">
+          <div class="feature-item" data-reveal>
+            <i class="fa-solid fa-wheat-awn" aria-hidden="true"></i>
+            <h3>Massa artesanal</h3>
+            <p>Fermentação lenta e preparo diário, do jeito que uma boa massa pede.</p>
+          </div>
+          <div class="feature-item" data-reveal>
+            <i class="fa-solid fa-fire-flame-curved" aria-hidden="true"></i>
+            <h3>Forno de alta temperatura</h3>
+            <p>Assadas rápido, no ponto certo, com borda crocante e recheio no ponto.</p>
+          </div>
+          <div class="feature-item" data-reveal>
+            <i class="fa-solid fa-leaf" aria-hidden="true"></i>
+            <h3>Ingredientes selecionados</h3>
+            <p>Escolha cuidadosa de cada item que vai para o forno.</p>
+          </div>
+          <div class="feature-item" data-reveal>
+            <i class="fa-solid fa-heart" aria-hidden="true"></i>
+            <h3>Atendimento familiar</h3>
+            <p>Recepção calorosa, do jeito que se recebe alguém em casa.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================
+         AVALIAÇÕES
+    ======================================================= -->
+    <section class="reviews" id="avaliacoes">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <p class="eyebrow">Avaliações</p>
+          <h2 class="section-title">O que dizem sobre a casa</h2>
+        </div>
+
+        <div class="reviews-summary" data-reveal>
+          <div class="reviews-score">
+            <span class="score-number">4,5</span>
+            <div class="score-stars" aria-hidden="true">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star-half-stroke"></i>
+            </div>
+            <span class="score-caption">no Google · +600 avaliações</span>
+          </div>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card" data-reveal>
+            <div class="review-stars" aria-hidden="true">★★★★★</div>
+            <p>"Ambiente super acolhedor, lembra a casa da avó mesmo. A massa é o diferencial."</p>
+            <span class="review-author">— avaliação ilustrativa</span>
+          </article>
+          <article class="review-card" data-reveal>
+            <div class="review-stars" aria-hidden="true">★★★★★</div>
+            <p>"Fomos em grupo e todo mundo achou uma pizza favorita diferente. Lugar tem climão bom."</p>
+            <span class="review-author">— avaliação ilustrativa</span>
+          </article>
+          <article class="review-card" data-reveal>
+            <div class="review-stars" aria-hidden="true">★★★★☆</div>
+            <p>"Pizza doce surpreendeu. Voltaria só pra experimentar as especiais também."</p>
+            <span class="review-author">— avaliação ilustrativa</span>
+          </article>
+        </div>
+
+        <p class="reviews-note" data-reveal>As avaliações exibidas são apenas ilustrativas.</p>
+      </div>
+    </section>
+
+    <!-- ======================================================
+         LOCALIZAÇÃO
+    ======================================================= -->
+    <section class="location" id="localizacao">
+      <div class="container location-grid">
+        <div class="location-text" data-reveal>
+          <p class="eyebrow">Onde estamos</p>
+          <h2 class="section-title">Cornélio Procópio – PR</h2>
+          <p class="lead">
+            A casa fica na cidade de Cornélio Procópio, no Paraná. O endereço completo
+            e outros dados de contato podem ser confirmados diretamente com a pizzaria.
+          </p>
+          <ul class="location-meta">
+            <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Cornélio Procópio – PR</li>
+            <li><i class="fa-solid fa-tags" aria-hidden="true"></i> Faixa de preço: R$ 20–40</li>
+            <li><i class="fa-solid fa-utensils" aria-hidden="true"></i> Categoria: Pizzaria</li>
+          </ul>
+        </div>
+
+        <div class="location-map" data-reveal aria-label="Mapa ilustrativo de localização">
+          <div class="map-placeholder">
+            <i class="fa-solid fa-map-location-dot" aria-hidden="true"></i>
+            <span>Mapa incorporado — área reservada</span>
+            <small>Cornélio Procópio – PR</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================
+         CTA FINAL
+    ======================================================= -->
+    <section class="final-cta" id="pedido">
+      <div class="container final-cta-inner" data-reveal>
+        <p class="eyebrow eyebrow--light">Bora pra mesa</p>
+        <h2 class="final-cta-title">Peça sua pizza favorita.</h2>
+        <button class="btn btn-primary btn-large" disabled title="Pedidos on-line em breve — protótipo de demonstração">
+          Fazer Pedido
+        </button>
+        <p class="final-cta-note">Pedidos on-line em breve. Este botão está desativado neste protótipo.</p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ======================================================
+       RODAPÉ
+  ======================================================= -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <span class="brand-text"><span aria-hidden="true">🍕</span> Della<em>Nonna</em></span>
+        <p>Cantina caseira em Cornélio Procópio – PR.</p>
+      </div>
+
+      <div class="footer-links">
+        <h4>Navegação</h4>
+        <a href="#sobre">História</a>
+        <a href="#especialidades">Cardápio</a>
+        <a href="#avaliacoes">Avaliações</a>
+        <a href="#localizacao">Localização</a>
+      </div>
+
+      <div class="footer-social">
+        <h4>Redes</h4>
+        <div class="social-icons">
+          <a href="#" onclick="return false;" aria-disabled="true" title="Indisponível neste protótipo"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+          <a href="#" onclick="return false;" aria-disabled="true" title="Indisponível neste protótipo"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a>
+          <a href="#" onclick="return false;" aria-disabled="true" title="Indisponível neste protótipo"><i class="fa-brands fa-facebook" aria-hidden="true"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom container">
+      <p><strong>Pizzaria Della Nonna</strong> — protótipo desenvolvido exclusivamente para demonstração comercial.</p>
+      <p>Este site não representa o site oficial da empresa. Todas as informações públicas usadas foram extraídas do Google Maps; imagens são ilustrações genéricas.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
